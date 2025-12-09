@@ -1,0 +1,1 @@
+# Opencore-EFI-for-HP-250-G7
