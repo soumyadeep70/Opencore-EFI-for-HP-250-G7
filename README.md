@@ -13,5 +13,4 @@
   * `512GB SSD (CT500MX500SSD1)`
   * `1TB HDD (TOSHIBA MQ04ABF100)`
 * **Wi‑Fi/Bluetooth:**
-  * `Realtek RTL8822BE 802.11ac NGFF` → **no Wi‑Fi/Bluetooth on macOS**
-
+  * `Realtek RTL8822BE 802.11ac NGFF`
